@@ -3,7 +3,7 @@
 
 在线地址
 --------
-https://ya-chang.github.io/interface-specimens/
+https://yac0v0.github.io/interface-specimens/
 手机、电脑都可以直接打开，不用解压，也不用起本地服务。
 
 这是什么
